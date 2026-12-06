@@ -48,7 +48,7 @@
                 <configuration>
                     <suiteXmlFiles>
                         <suiteXmlFile>
-                          C:\Users\22nik\git\ExtendRepo\ExtendReportJenkins\testng.xml
+                            src/test/resources/testng.xml
                         </suiteXmlFile>
                     </suiteXmlFiles>
                 </configuration>
