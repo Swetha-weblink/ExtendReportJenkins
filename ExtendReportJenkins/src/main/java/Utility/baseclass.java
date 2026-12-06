@@ -38,7 +38,7 @@ public class baseclass {
         p = new Properties();
 
         FileInputStream fis = new FileInputStream(
-            "C:\\Users\\22nik\\eclipse-GitDemo\\ExtendReportJenkins\\TestData"
+            "TestData.properties"
         );
 
         p.load(fis);
