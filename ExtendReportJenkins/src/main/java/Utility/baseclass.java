@@ -23,15 +23,12 @@ import PomUtility.LoginPage;
 public class baseclass {
 
     public WebDriver driver;
-
     public Properties p;
-
     public LoginPage lp;
 
-    // Extent Report object
     public static ExtentReports extent;
 
-    // Load property file and initialize Extent Report
+    // Load properties and initialize Extent Report
     @BeforeSuite
     public void loadProperties() throws IOException {
 
@@ -46,13 +43,12 @@ public class baseclass {
 
         System.out.println("Properties loaded successfully");
 
-        // Create report folder
         new File("test-output").mkdirs();
 
-        // Configure Extent Report
         ExtentSparkReporter spark =
                 new ExtentSparkReporter(
-                    "test-output/VtigerExtentReport.html");
+                    "test-output/VtigerExtentReport.html"
+                );
 
         extent = new ExtentReports();
 
@@ -65,31 +61,30 @@ public class baseclass {
         System.out.println("Extent Report initialized");
     }
 
-    // Launch browser
+    // Launch Edge browser
     @BeforeClass
     public void launchBrowser() {
 
+        EdgeOptions options = new EdgeOptions();
 
-    	    EdgeOptions options = new EdgeOptions();
+        // Run browser in headless mode for Jenkins
+        options.addArguments("--headless=new");
 
-    	    options.addArguments("--disable-gpu");
-    	    options.addArguments("--disable-extensions");
-    	    options.addArguments("--remote-allow-origins=*");
+        options.addArguments("--disable-gpu");
+        options.addArguments("--disable-extensions");
+        options.addArguments("--window-size=1920,1080");
 
-    	    driver = new EdgeDriver(options);
+        driver = new EdgeDriver(options);
 
-    	    driver.manage().window().maximize();
+        driver.manage().timeouts()
+                .implicitlyWait(Duration.ofSeconds(10));
 
-    	    driver.manage().timeouts()
-    	            .implicitlyWait(Duration.ofSeconds(10));
+        driver.get(p.getProperty("url"));
 
-    	    driver.get(p.getProperty("url"));
+        lp = new LoginPage(driver);
 
-    	    lp = new LoginPage(driver);
-
-    	    System.out.println("Edge browser launched successfully");
-    	}
-    
+        System.out.println("Edge browser launched successfully");
+    }
 
     // Close browser
     @AfterClass(alwaysRun = true)
@@ -101,7 +96,7 @@ public class baseclass {
         }
     }
 
-    // Generate and save Extent Report
+    // Generate Extent Report
     @AfterSuite(alwaysRun = true)
     public void flushReport() {
 
