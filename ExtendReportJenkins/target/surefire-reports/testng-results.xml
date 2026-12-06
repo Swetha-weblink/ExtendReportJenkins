@@ -2,28 +2,28 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-06T18:19:20 IST" name="Suite" finished-at="2026-12-06T18:19:24 IST" duration-ms="3712">
+  <suite started-at="2026-12-06T18:23:35 IST" name="Suite" finished-at="2026-12-06T18:23:37 IST" duration-ms="2204">
     <groups>
     </groups>
-    <test started-at="2026-12-06T18:19:20 IST" name="Test" finished-at="2026-12-06T18:19:24 IST" duration-ms="3712">
+    <test started-at="2026-12-06T18:23:35 IST" name="Test" finished-at="2026-12-06T18:23:37 IST" duration-ms="2204">
       <class name="testing.Logintest">
-        <test-method is-config="true" signature="loadProperties()[pri:0, instance:testing.Logintest@20ce78ec]" started-at="2026-12-06T18:19:20 IST" name="loadProperties" finished-at="2026-12-06T18:19:20 IST" duration-ms="159" status="PASS">
+        <test-method is-config="true" signature="loadProperties()[pri:0, instance:testing.Logintest@55b7a4e0]" started-at="2026-12-06T18:23:35 IST" name="loadProperties" finished-at="2026-12-06T18:23:35 IST" duration-ms="170" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loadProperties -->
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:testing.Logintest@20ce78ec]" started-at="2026-12-06T18:19:20 IST" name="launchBrowser" finished-at="2026-12-06T18:19:22 IST" duration-ms="2168" status="PASS">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:testing.Logintest@55b7a4e0]" started-at="2026-12-06T18:23:35 IST" name="launchBrowser" finished-at="2026-12-06T18:23:37 IST" duration-ms="1886" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="Logintestpage()[pri:0, instance:testing.Logintest@20ce78ec]" started-at="2026-12-06T18:19:22 IST" name="Logintestpage" finished-at="2026-12-06T18:19:24 IST" duration-ms="1367" status="PASS">
+        <test-method signature="Logintestpage()[pri:0, instance:testing.Logintest@55b7a4e0]" started-at="2026-12-06T18:23:37 IST" name="Logintestpage" finished-at="2026-12-06T18:23:37 IST" duration-ms="132" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Logintestpage -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testing.Logintest@20ce78ec]" started-at="2026-12-06T18:19:24 IST" name="closeBrowser" finished-at="2026-12-06T18:19:24 IST" duration-ms="151" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testing.Logintest@55b7a4e0]" started-at="2026-12-06T18:23:37 IST" name="closeBrowser" finished-at="2026-12-06T18:23:37 IST" duration-ms="159" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="flushReport()[pri:0, instance:testing.Logintest@20ce78ec]" started-at="2026-12-06T18:19:24 IST" name="flushReport" finished-at="2026-12-06T18:19:24 IST" duration-ms="238" status="PASS">
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:testing.Logintest@55b7a4e0]" started-at="2026-12-06T18:23:37 IST" name="flushReport" finished-at="2026-12-06T18:23:38 IST" duration-ms="256" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- flushReport -->
