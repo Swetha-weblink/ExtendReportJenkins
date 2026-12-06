@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-06T17:33:33 IST" name="Default suite" finished-at="2026-12-06T17:33:35 IST" duration-ms="2088">
+    <groups>
+    </groups>
+    <test started-at="2026-12-06T17:33:33 IST" name="Default test" finished-at="2026-12-06T17:33:35 IST" duration-ms="2088">
+      <class name="testing.Logintest">
+        <test-method is-config="true" signature="loadProperties()[pri:0, instance:testing.Logintest@4d5d943d]" started-at="2026-12-06T17:33:33 IST" name="loadProperties" finished-at="2026-12-06T17:33:33 IST" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadProperties -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:testing.Logintest@4d5d943d]" started-at="2026-12-06T17:33:33 IST" name="launchBrowser" finished-at="2026-12-06T17:33:35 IST" duration-ms="1733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="Logintestpage()[pri:0, instance:testing.Logintest@4d5d943d]" started-at="2026-12-06T17:33:35 IST" name="Logintestpage" finished-at="2026-12-06T17:33:35 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logintestpage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testing.Logintest@4d5d943d]" started-at="2026-12-06T17:33:35 IST" name="closeBrowser" finished-at="2026-12-06T17:33:35 IST" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:testing.Logintest@4d5d943d]" started-at="2026-12-06T17:33:35 IST" name="flushReport" finished-at="2026-12-06T17:33:35 IST" duration-ms="236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- testing.Logintest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
