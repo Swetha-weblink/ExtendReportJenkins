@@ -9,7 +9,7 @@ import java.io.File;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.edge.EdgeDriver;
-
+import org.openqa.selenium.edge.EdgeOptions;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
@@ -69,18 +69,27 @@ public class baseclass {
     @BeforeClass
     public void launchBrowser() {
 
-        driver = new EdgeDriver();
 
-        driver.manage().window().maximize();
+    	    EdgeOptions options = new EdgeOptions();
 
-        driver.manage().timeouts()
-              .implicitlyWait(Duration.ofSeconds(10));
+    	    options.addArguments("--disable-gpu");
+    	    options.addArguments("--disable-extensions");
+    	    options.addArguments("--remote-allow-origins=*");
 
-        driver.get(p.getProperty("url"));
+    	    driver = new EdgeDriver(options);
 
-        // Initialize POM after browser launch
-        lp = new LoginPage(driver);
-    }
+    	    driver.manage().window().maximize();
+
+    	    driver.manage().timeouts()
+    	            .implicitlyWait(Duration.ofSeconds(10));
+
+    	    driver.get(p.getProperty("url"));
+
+    	    lp = new LoginPage(driver);
+
+    	    System.out.println("Edge browser launched successfully");
+    	}
+    
 
     // Close browser
     @AfterClass(alwaysRun = true)
