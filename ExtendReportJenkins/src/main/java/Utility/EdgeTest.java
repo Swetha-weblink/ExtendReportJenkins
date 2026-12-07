@@ -32,7 +32,7 @@ public class EdgeTest {
         } finally {
 
             if (driver != null) {
-                driver.quit();
+               
             }
         }
     }
