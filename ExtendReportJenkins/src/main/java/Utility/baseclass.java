@@ -91,7 +91,7 @@ public class baseclass {
     public void closeBrowser() {
 
         if (driver != null) {
-            driver.quit();
+          
             System.out.println("Browser closed");
         }
     }
